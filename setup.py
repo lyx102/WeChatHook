@@ -5,6 +5,7 @@
 #   $ pipenv install twine --dev
 
 import io
+import json
 import os
 import sys
 from shutil import rmtree
