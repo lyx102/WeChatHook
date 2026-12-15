@@ -1,6 +1,7 @@
 import os
 import json
 import typing
+import base64
 import traceback
 import socketserver
 from functools import lru_cache
